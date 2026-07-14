@@ -1,0 +1,102 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  padding: 0 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: whitesmoke;
+}
+
+.body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  margin: 20px;
+}
+.wrap{
+    min-height: 100vh;
+    padding: 20px;
+    background-color: white;
+    padding: 50px;
+    margin-bottom: 20px;
+}
+img{
+  width: 80px;
+  margin-bottom: 20px;
+}
+.header1{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+.header1 p{
+  text-align: left;
+  width: 450px;
+}
+.header2{
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+.header2 .date{
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+.head2{
+  font-size: 12px;
+}
+.dear{
+  line-height: 2;
+  margin-bottom: 20px;
+}
+.renew{
+  text-decoration: underline;
+}
+
+.policy{
+  display: flex;
+  gap: 50px;
+  justify-content: space-between;
+  line-height: 2;
+}
+.policy h3{
+  flex: 1;
+  font-size: 17px;
+  font-weight: bold;
+}
+.policy p{
+  text-align: left;
+  width: 300px;
+  flex: 2 ;
+  font-weight: bold;
+}
+.policies{
+  margin-bottom: 20px;
+}
+.para .pls{
+    margin: 10px 5px;
+}
+.red{
+  margin: 5px;
+  color: rgb(243, 77, 77);
+}
+.on{
+  margin: 7px 0;
+  color: rgb(243, 77, 77);
+}
+.wrap3{
+  padding-top: 20px;
+}
