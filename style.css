@@ -43,7 +43,7 @@ img{
   width: 450px;
 }
 .header2{
-  margin-bottom: 20px;
+  margin-bottom: 30px;
   line-height: 1.5;
 }
 .header2 .date{
@@ -58,12 +58,16 @@ img{
 .head2{
   font-size: 12px;
 }
+.we{
+  margin-bottom: 10px;
+}
 .dear{
   line-height: 2;
   margin-bottom: 20px;
 }
 .renew{
   text-decoration: underline;
+  font-weight: bold;
 }
 
 .policy{
